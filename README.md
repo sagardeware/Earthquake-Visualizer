@@ -9,6 +9,7 @@ To get started with this application:
    npm install
    ```
 
+
 2. Start the server:
    ```bash
    npm start
